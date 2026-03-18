@@ -1,0 +1,12 @@
+package es.uah.matcomp.mp.e1.ejerciciosclases.d;
+
+abstract class Animal {
+    String name;
+
+    public Animal(String name){
+        this.name = name;
+    }
+
+    abstract void greets();
+
+}
